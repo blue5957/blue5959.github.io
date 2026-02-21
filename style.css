@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #FAF3E0, #FFFDF8);
+  color: #3E2723;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-family: "Noto Serif", serif;
+  color: #4d352d;
+}
+
+/* --Header / Hero-- */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: #c79f6a;
+  color: #e3dbc1;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  animation: fadeSlide 2s ease;
+  color: #efedd3;
+}
+
+nav {
+  margin-top: 25px;
+}
+
+nav a {
+  margin: 0 14px;
+  text-decoration: none;
+  color: #efedd3;
+  font-weight: bold;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  border-color: #5d4037;
+  color: #5D4037;
+}
+
+.intro {
+  max-width: 720px;
+  margin: 30px auto 0;
+  font-size: 1rem;
+  opacity: 0.95;
+  color: #FAF3E0;
+}
+
+/* --Featured Cities-- */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 60px 30px;
+}
+
+.card {
+  background: #FFFFFF;
+  border-radius: 18px;
+  padding: 28px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(141,110,99,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(141,110,99,0.35);
+}
+
+/* --Gallery Section--*/
+#gallery {
+  padding: 70px 30px;
+  background-color: #FFF8E1;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  box-sizing: border-box;
+}
+
+.city-card {
+  width: 270px;
+  height:400px ;
+  object-fit: cover;
+  margin-bottom: 10px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 35px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 7px 9px rgba(0, 0, 0, 0.208);
+  transition: transform 0.3s ease;
+}
+
+.city-card:hover {
+  transform: translateY(-10px);
+  background: #E6BE8A;
+  color: #3E2723;
+}
+
+/* --City of the Day-- */
+.city-day {
+  padding: 70px 30px;
+  background: linear-gradient(180deg, #FAF3E0, #FFFFFF);
+}
+
+.city-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 255px;
+  align-items: center;
+  background: #FFFFFF;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+.city-info {
+  flex: 1;
+  padding: 22px;
+  border-radius: 14px;
+  transition: background-color 0.4s ease, transform 0.3s ease;
+}
+
+.city-info:hover {
+  background-color: #E6BE8A;
+  color: #3E2723;
+  transform: translateY(-6px);
+}
+
+/* --Form Section-- */
+#submit {
+  padding: 70px 30px;
+  background-color: #FFF8E1;
+}
+
+.city-form {
+  max-width: 430px;
+  margin: auto;
+  display: grid;
+  gap: 15px;
+}
+
+input,
+textarea {
+  padding: 13px;
+  border-radius: 10px;
+  border: 2px solid #A1887F;
+  font-size: 0.95rem;
+  background-color: #FFFDF8;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #D7A86E;
+  box-shadow: 0 0 10px rgba(215,168,110,0.6);
+  outline: none;
+}
+
+button {
+  padding: 14px;
+  background: linear-gradient(
+    135deg,
+    #8D6E63,
+    #D7A86E
+  );
+  color: #FFFFFF;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* --Footer-- */
+footer {
+  text-align: center;
+  padding: 22px;
+  background-color: #7a5549;
+  color: #FFFDE7;
+}
+
+/* --Animations-- */
+@keyframes fadeSlide {}
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
